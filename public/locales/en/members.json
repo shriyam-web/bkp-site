@@ -1,0 +1,15 @@
+{
+  "title": "Party Members",
+  "description": "Meet the members of Bahujan Kranti Party working for social change",
+  "national": "National Level",
+  "state": "State Level",
+  "district": "District Level",
+  "search": "Search members...",
+  "filter": "Filter by",
+  "allRegions": "All Regions",
+  "noMembers": "No members found",
+  "role": "Role",
+  "region": "Region",
+  "contact": "Contact",
+  "joinDate": "Join Date"
+}

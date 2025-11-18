@@ -1,0 +1,48 @@
+{
+  "title": "Support Our Movement",
+  "subtitle": "Your donation helps us continue our work for social justice",
+  "description": "Every contribution makes a difference in our fight for equality and justice",
+  "modes": "Payment Methods",
+  "oneTime": "One-Time Donation",
+  "recurring": "Recurring Donation",
+  "amount": "Amount",
+  "selectAmount": "Select Amount",
+  "customAmount": "Custom Amount",
+  "currency": "₹",
+  "paymentMethods": {
+    "razorpay": "Razorpay Payment",
+    "upi": "UPI Payment",
+    "bank": "Bank Transfer",
+    "offline": "Offline Donation"
+  },
+  "razorpay": "Pay with Card, Netbanking, or Wallet",
+  "upi": {
+    "title": "Scan QR Code to Donate via UPI",
+    "description": "Use Google Pay, PhonePe, or any UPI app to scan this QR code"
+  },
+  "bank": {
+    "title": "Bank Transfer Details",
+    "accountHolder": "Account Holder: Bahujan Kranti Party",
+    "accountNumber": "Account Number: 1234567890",
+    "ifsc": "IFSC Code: BKPR0001234",
+    "bankName": "Bank of India (BKP Branch)",
+    "note": "Please mention your name and 'DONATION' in the reference"
+  },
+  "offline": {
+    "title": "Offline Donation",
+    "description": "Send a cheque or bank draft made payable to Bahujan Kranti Party",
+    "address": "Bahujan Kranti Party, Grassroots Office, India"
+  },
+  "receipt": "You will receive a donation receipt via email",
+  "taxBenefit": "Donations may be eligible for tax deduction under Section 80G*",
+  "impact": {
+    "title": "Your Impact",
+    "items": [
+      "₹100 - Provides educational materials",
+      "₹500 - Funds grassroots campaigns",
+      "₹1000 - Supports community organizing",
+      "₹5000 - Enables regional expansion"
+    ]
+  },
+  "privacy": "Your information is safe with us and will not be shared"
+}

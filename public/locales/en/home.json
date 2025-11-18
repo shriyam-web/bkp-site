@@ -1,0 +1,116 @@
+{
+  "hero": {
+    "title": "Bahujan Kranti Party",
+    "subtitle": "Marxwaad-Ambedkarwaad",
+    "description": "A political movement dedicated to economic justice, social equality, and democratic participation for all marginalized communities.",
+    "primaryCta": "Join the Movement",
+    "secondaryCta": "Learn More"
+  },
+  "values": {
+    "title": "Our Principles",
+    "description": "Guided by Marxwaad-Ambedkarwaad, we work towards economic justice and social equality.",
+    "items": [
+      {
+        "title": "Economic Justice",
+        "description": "Fair distribution of wealth and workers' rights",
+        "icon": "⚖️",
+        "color": "from-gray-900 to-gray-800"
+      },
+      {
+        "title": "Social Equality",
+        "description": "Eliminating caste discrimination and ensuring equal rights",
+        "icon": "🤝",
+        "color": "from-gray-900 to-gray-800"
+      },
+      {
+        "title": "Grassroots Democracy",
+        "description": "Empowering local communities in decision-making",
+        "icon": "🌱",
+        "color": "from-gray-900 to-gray-800"
+      },
+      {
+        "title": "Inclusive Development",
+        "description": "Creating opportunities for marginalized communities",
+        "icon": "📈",
+        "color": "from-gray-900 to-gray-800"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Our History",
+    "description": "Building a movement for change since 2018",
+    "events": [
+      {
+        "year": "2018",
+        "title": "Foundation",
+        "description": "Party established with Marxwaad-Ambedkarwaad principles"
+      },
+      {
+        "year": "2020",
+        "title": "First Victories",
+        "description": "Won local elections in multiple districts"
+      },
+      {
+        "year": "2022",
+        "title": "National Growth",
+        "description": "Expanded to 28 states with growing membership"
+      },
+      {
+        "year": "2024",
+        "title": "Digital Platform",
+        "description": "Launched modern digital engagement tools"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Our Impact",
+    "description": "Real change in communities across India",
+    "stories": [
+      {
+        "title": "Farmer Support",
+        "description": "Helped farmers secure fair prices through collective action",
+        "metric": "10,000+ Farmers",
+        "location": "Punjab & Haryana"
+      },
+      {
+        "title": "Education Access",
+        "description": "Established free coaching centers for underprivileged students",
+        "metric": "200+ Centers",
+        "location": "Across India"
+      },
+      {
+        "title": "Workers' Rights",
+        "description": "Won legal victories for minimum wage protections",
+        "metric": "50,000+ Workers",
+        "location": "Industrial States"
+      }
+    ]
+  },
+  "join": {
+    "title": "Get Involved",
+    "description": "Join us in building a better India",
+    "options": [
+      {
+        "title": "Membership",
+        "description": "Become part of our movement",
+        "cta": "Join Now",
+        "link": "/membership",
+        "icon": "👥"
+      },
+      {
+        "title": "Volunteer",
+        "description": "Contribute your time and skills",
+        "cta": "Volunteer",
+        "link": "/contact",
+        "icon": "🤝"
+      },
+      {
+        "title": "Donate",
+        "description": "Support our initiatives financially",
+        "cta": "Donate",
+        "link": "/donate",
+        "icon": "💳"
+      }
+    ]
+  }
+}

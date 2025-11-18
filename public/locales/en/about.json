@@ -1,0 +1,45 @@
+{
+  "title": "About Bahujan Kranti Party",
+  "hero": "Our Movement",
+  "vision": {
+    "title": "Our Vision",
+    "content": "A society free from exploitation, discrimination, and inequality where all people have equal opportunity to thrive and participate in democratic processes."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "content": "To organize grassroots communities and work towards economic justice, social equality, and empowerment of the Bahujan (oppressed masses) through democratic and constitutional means."
+  },
+  "coreValues": {
+    "title": "Core Values",
+    "values": [
+      {
+        "name": "Marxwaad (Marxism)",
+        "description": "Scientific understanding of class struggle and economic systems to achieve social transformation"
+      },
+      {
+        "name": "Ambedkarvaad (Ambedkarvad)",
+        "description": "Commitment to social equality, constitutional rights, and empowerment of marginalized communities"
+      },
+      {
+        "name": "Democracy",
+        "description": "Belief in democratic processes and collective decision-making"
+      },
+      {
+        "name": "Equality",
+        "description": "Working towards economic and social equality for all"
+      },
+      {
+        "name": "Justice",
+        "description": "Pursuing justice through constitutional and democratic means"
+      },
+      {
+        "name": "Transparency",
+        "description": "Operating with transparency and accountability to our members and constituents"
+      }
+    ]
+  },
+  "leadership": {
+    "title": "Party Leadership",
+    "subtitle": "Meet the founders and core committee members leading this movement"
+  }
+}

@@ -1,0 +1,137 @@
+export interface Member {
+  id: string;
+  name: string;
+  role: string;
+  level: "national" | "state" | "district";
+  state?: string;
+  district?: string;
+  bio: string;
+  image: string;
+  joinDate: Date;
+  email?: string;
+  phone?: string;
+}
+
+export const members: Member[] = [
+  {
+    id: "1",
+    name: "Rajesh Kumar Singh",
+    role: "National President",
+    level: "national",
+    bio: "Social activist and founder of Bahujan Kranti Party with 15+ years of grassroots experience",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-01-01"),
+    email: "rajesh@bkparty.in",
+    phone: "+91-9999999901",
+  },
+  {
+    id: "2",
+    name: "Priya Patel",
+    role: "National Secretary",
+    level: "national",
+    bio: "Women's rights activist and organizer with expertise in community development",
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-02-01"),
+    email: "priya@bkparty.in",
+    phone: "+91-9999999902",
+  },
+  {
+    id: "3",
+    name: "Amit Sharma",
+    role: "National Treasurer",
+    level: "national",
+    bio: "Economist and financial analyst dedicated to economic justice",
+    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-03-01"),
+    email: "amit@bkparty.in",
+    phone: "+91-9999999903",
+  },
+  {
+    id: "4",
+    name: "Neha Gupta",
+    role: "State President - Maharashtra",
+    level: "state",
+    state: "Maharashtra",
+    bio: "Community organizer and grassroots activist from Mumbai",
+    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-04-15"),
+    email: "neha.maharashtra@bkparty.in",
+    phone: "+91-8888888801",
+  },
+  {
+    id: "5",
+    name: "Vikram Desai",
+    role: "State President - Karnataka",
+    level: "state",
+    state: "Karnataka",
+    bio: "Labour rights activist and organizer in Bangalore",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-05-01"),
+    email: "vikram.karnataka@bkparty.in",
+    phone: "+91-8888888802",
+  },
+  {
+    id: "6",
+    name: "Sunita Rao",
+    role: "State President - Tamil Nadu",
+    level: "state",
+    state: "Tamil Nadu",
+    bio: "Social justice activist and community leader in Chennai",
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-06-01"),
+    email: "sunita.tn@bkparty.in",
+    phone: "+91-8888888803",
+  },
+  {
+    id: "7",
+    name: "Harish Kumar",
+    role: "District Coordinator - Pune",
+    level: "district",
+    state: "Maharashtra",
+    district: "Pune",
+    bio: "Grassroots organizer and community mobilizer",
+    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-07-10"),
+    email: "harish.pune@bkparty.in",
+    phone: "+91-7777777801",
+  },
+  {
+    id: "8",
+    name: "Deepa Sharma",
+    role: "District Coordinator - Nashik",
+    level: "district",
+    state: "Maharashtra",
+    district: "Nashik",
+    bio: "Women's empowerment leader and organizer",
+    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-08-05"),
+    email: "deepa.nashik@bkparty.in",
+    phone: "+91-7777777802",
+  },
+  {
+    id: "9",
+    name: "Sanjay Prabhu",
+    role: "District Coordinator - Bangalore",
+    level: "district",
+    state: "Karnataka",
+    district: "Bangalore",
+    bio: "Tech sector workers' rights activist",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-09-01"),
+    email: "sanjay.bangalore@bkparty.in",
+    phone: "+91-7777777803",
+  },
+  {
+    id: "10",
+    name: "Lakshmi Menon",
+    role: "District Coordinator - Chennai",
+    level: "district",
+    state: "Tamil Nadu",
+    district: "Chennai",
+    bio: "Dalit rights activist and community organizer",
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
+    joinDate: new Date("2024-09-15"),
+    email: "lakshmi.chennai@bkparty.in",
+    phone: "+91-7777777804",
+  },
+];

@@ -1,0 +1,32 @@
+{
+  "title": "Party Journey",
+  "subtitle": "From Inception to Grassroots Movement",
+  "description": "Tracing the growth and milestones of Bahujan Kranti Party",
+  "timeline": [
+    {
+      "year": 2024,
+      "title": "Party Founded",
+      "description": "Bahujan Kranti Party is established with the vision of Marxwaad-Ambedkarwaad principles"
+    },
+    {
+      "year": 2024,
+      "title": "First State Expansion",
+      "description": "Party expands to 5 major states with grassroots organizing"
+    },
+    {
+      "year": 2025,
+      "title": "10,000 Members Milestone",
+      "description": "Reaching 10,000 registered members across the country"
+    },
+    {
+      "year": 2025,
+      "title": "National Campaign Launch",
+      "description": "Launch of nationwide campaign for economic justice"
+    }
+  ],
+  "manifesto": {
+    "title": "Party Manifesto",
+    "description": "Read our detailed manifesto outlining our vision and policies",
+    "download": "Download PDF"
+  }
+}

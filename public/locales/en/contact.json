@@ -1,0 +1,31 @@
+{
+  "title": "Get in Touch",
+  "subtitle": "Contact us for queries, volunteering, or collaboration",
+  "form": {
+    "name": "Your Name",
+    "email": "Your Email",
+    "phone": "Phone Number",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Send Message",
+    "submitting": "Sending...",
+    "success": "Thank you! We'll get back to you soon.",
+    "error": "An error occurred. Please try again."
+  },
+  "info": {
+    "title": "Contact Information",
+    "email": "Email: contact@bkparty.in",
+    "phone": "Phone: +91-XXXXXXXXXX",
+    "address": "Address: Grassroots Office, India",
+    "hours": "Hours: Mon-Fri, 9 AM - 5 PM IST"
+  },
+  "volunteer": {
+    "title": "Want to Volunteer?",
+    "description": "Join us as a volunteer and be part of the movement for change",
+    "button": "Volunteer Now"
+  },
+  "follow": {
+    "title": "Follow Us",
+    "description": "Stay connected on social media"
+  }
+}

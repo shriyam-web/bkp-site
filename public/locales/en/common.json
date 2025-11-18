@@ -1,0 +1,42 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "journey": "Journey",
+    "news": "News",
+    "gallery": "Gallery",
+    "members": "Members",
+    "member": "Become a Member",
+    "donate": "Donate",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "footer": {
+    "about": "Bahujan Kranti Party (Marxwaad-Ambedkarwaad) is a grassroots political movement dedicated to social justice and economic equality.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us",
+    "copyright": "© 2025 Bahujan Kranti Party. All rights reserved.",
+    "partyRegistration": "Party Registration No: BKP/REG/2024",
+    "address": "Grassroots Office, India",
+    "email": "contact@bkparty.in",
+    "phone": "+91-XXXXXXXXXX"
+  },
+  "cta": {
+    "joinNow": "Join the Movement",
+    "donateNow": "Donate Now",
+    "learnMore": "Learn More",
+    "viewGallery": "View Gallery",
+    "readMore": "Read More",
+    "becomeMember": "Become a Member",
+    "viewMembers": "View Members",
+    "volunteer": "Volunteer",
+    "share": "Share"
+  },
+  "language": {
+    "en": "English",
+    "hi": "हिन्दी"
+  }
+}

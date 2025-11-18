@@ -1,0 +1,39 @@
+
+> bkp-site@0.1.0 build
+> next build
+
+   ▲ Next.js 16.0.3 (Turbopack)
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 6.7s
+   Running TypeScript ...
+   Collecting page data using 11 workers ...
+   Generating static pages using 11 workers (0/19) ...
+   Generating static pages using 11 workers (4/19) 
+   Generating static pages using 11 workers (9/19) 
+   Generating static pages using 11 workers (14/19) 
+ ✓ Generating static pages using 11 workers (19/19) in 3.2s
+   Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /admin/dashboard
+├ ○ /admin/donations
+├ ○ /admin/gallery
+├ ○ /admin/login
+├ ○ /admin/members
+├ ○ /admin/memberships
+├ ○ /admin/news
+├ ○ /contact
+├ ○ /donate
+├ ○ /gallery
+├ ○ /journey
+├ ○ /members
+├ ○ /membership
+└ ○ /news
+
+
+○  (Static)  prerendered as static content
+

@@ -1,0 +1,32 @@
+{
+  "title": "Become a Member",
+  "subtitle": "Join the Movement for Social Justice",
+  "banner": "Free membership available for limited time only!",
+  "form": {
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "dob": "Date of Birth",
+    "address": "Address",
+    "state": "State",
+    "district": "District",
+    "community": "Community (Optional)",
+    "bio": "About You (Optional)",
+    "acceptTerms": "I agree to the terms and conditions",
+    "submit": "Apply for Membership",
+    "submitting": "Submitting...",
+    "success": "Application submitted successfully! Check your email for confirmation.",
+    "error": "An error occurred. Please try again."
+  },
+  "benefits": {
+    "title": "Membership Benefits",
+    "items": [
+      "Access to exclusive party materials and updates",
+      "Participate in party meetings and discussions",
+      "Vote in party decisions",
+      "Receive party publications and newsletters",
+      "Networking opportunities with like-minded people"
+    ]
+  },
+  "terms": "By becoming a member, you agree to uphold the principles of Marxwaad-Ambedkarwaad and contribute to our movement for social justice."
+}
